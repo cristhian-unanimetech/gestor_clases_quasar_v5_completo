@@ -1,0 +1,26 @@
+# Dependencies
+backend/vendor/
+reservas-front/node_modules/
+
+# Environment files
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Laravel
+backend/bootstrap/cache/*.php
+backend/storage/logs/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Misc
+*.log
+cookies.txt
